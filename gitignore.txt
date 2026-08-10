@@ -1,0 +1,26 @@
+# Java compiled files
+*.class
+
+# Build folders
+bin/
+out/
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Log files
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db

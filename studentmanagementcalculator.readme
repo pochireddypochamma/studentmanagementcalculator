@@ -1,0 +1,208 @@
+# Student Management System in Java
+
+## Project Title
+
+**Student Management System Using Java**
+
+## Description
+
+The Student Management System is a console-based Java application used to manage student information.
+
+The application allows users to add, view, search, update, and delete student records.
+
+Student information includes:
+
+* Student ID
+* Student Name
+* Age
+* Course
+* Marks
+
+## Features
+
+* Add a new student
+* View all students
+* Search student by ID
+* Update student information
+* Delete student information
+* Prevent duplicate student IDs
+* Simple menu-driven interface
+
+## Project Structure
+
+```text
+Student-Management-System-Java/
+│
+├── StudentManagementSystem.java
+├── .gitignore
+└── README.md
+```
+
+## Technologies Used
+
+* Java
+* ArrayList
+* Scanner
+* Object-Oriented Programming
+
+## Java Concepts Used
+
+This project demonstrates:
+
+* Classes and objects
+* Constructors
+* Methods
+* ArrayList
+* Loops
+* `if-else`
+* `switch-case`
+* User input
+* Encapsulation of student data
+* CRUD operations
+
+## CRUD Operations
+
+The system supports the following operations:
+
+| Operation | Function            |
+| --------- | ------------------- |
+| Create    | Add Student         |
+| Read      | View/Search Student |
+| Update    | Update Student      |
+| Delete    | Delete Student      |
+
+## How to Run
+
+### Step 1: Install Java
+
+Check whether Java is installed:
+
+```bash
+java --version
+```
+
+### Step 2: Compile the Program
+
+Open the terminal inside the project folder and run:
+
+```bash
+javac StudentManagementSystem.java
+```
+
+### Step 3: Run the Program
+
+```bash
+java StudentManagementSystem
+```
+
+## Sample Output
+
+```text
+========================================
+       STUDENT MANAGEMENT SYSTEM
+========================================
+
+--------------- MENU ----------------
+1. Add Student
+2. View Students
+3. Search Student
+4. Update Student
+5. Delete Student
+6. Exit
+--------------------------------------
+Enter your choice: 1
+
+========== ADD STUDENT ==========
+Enter Student ID: 101
+Enter Student Name: Anjali
+Enter Age: 20
+Enter Course: Computer Science
+Enter Marks: 88.5
+
+Student added successfully!
+
+--------------- MENU ----------------
+1. Add Student
+2. View Students
+3. Search Student
+4. Update Student
+5. Delete Student
+6. Exit
+--------------------------------------
+Enter your choice: 2
+
+========== STUDENT LIST ==========
+----------------------------------------
+Student ID : 101
+Name       : Anjali
+Age        : 20
+Course     : Computer Science
+Marks      : 88.5
+----------------------------------------
+
+--------------- MENU ----------------
+1. Add Student
+2. View Students
+3. Search Student
+4. Update Student
+5. Delete Student
+6. Exit
+--------------------------------------
+Enter your choice: 3
+
+========== SEARCH STUDENT ==========
+Enter Student ID: 101
+
+----------------------------------------
+Student ID : 101
+Name       : Anjali
+Age        : 20
+Course     : Computer Science
+Marks      : 88.5
+----------------------------------------
+
+--------------- MENU ----------------
+1. Add Student
+2. View Students
+3. Search Student
+4. Update Student
+5. Delete Student
+6. Exit
+--------------------------------------
+Enter your choice: 6
+
+Thank you for using Student Management System!
+```
+
+## Example Student Record
+
+```text
+Student ID : 101
+Name       : Anjali
+Age        : 20
+Course     : Computer Science
+Marks      : 88.5
+```
+
+## Future Improvements
+
+The project can be extended by adding:
+
+* Database connectivity using MySQL
+* Login and authentication
+* Graphical User Interface
+* Student grade calculation
+* Attendance management
+* Multiple course management
+* File storage
+* Sorting students by marks or name
+
+## Conclusion
+
+The Student Management System successfully manages student records using Java.
+
+It provides basic CRUD operations through a simple console-based menu and demonstrates important Java programming and Object-Oriented Programming concepts.
+
+## Author
+
+**Student Management System - Java Project**
